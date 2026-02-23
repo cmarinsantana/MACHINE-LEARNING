@@ -1,0 +1,87 @@
+columna,tipo,missing_%,descripcion
+clase_comunicacion,object,99.99,
+elemento_tarea,object,99.0,
+tipo_elemento_tarea,object,99.0,
+asignado_nombre_ca,object,98.63,
+asignado_nombre_ca_hash,object,98.63,Hash SHA-256 (12 chars) del valor original para pseudonimización (determinístico).
+departamento_ca,object,98.63,
+estado_caso,object,98.63,
+fe_apertura,datetime64[ns],98.63,
+fe_cierre,datetime64[ns],98.63,
+fe_creacion_ca,datetime64[ns],98.63,
+numero_caso,object,98.63,
+tipo_afectacion,object,98.63,
+titulo_fin_hip,object,98.63,
+tarea_padre,object,95.72,
+t_pausada_hh,float64,53.82,
+vendedor_login_tarea,object,49.95,
+vendedor_login_tarea_hash,object,49.95,Hash SHA-256 (12 chars) del valor original para pseudonimización (determinístico).
+login_punto_tarea,object,48.27,
+login_punto_tarea_hash,object,48.27,Hash SHA-256 (12 chars) del valor original para pseudonimización (determinístico).
+login_tarea,object,42.62,
+login_tarea_hash,object,42.62,Hash SHA-256 (12 chars) del valor original para pseudonimización (determinístico).
+delta_acep_fin_h,float64,4.65,Horas entre fecha_aceptada y fecha_finalizada (negativos -> NaN).
+t_fin_acep_hh,float64,4.65,
+es_solucion,object,4.6,
+es_solucion_flag,Int64,4.6,"Indicador binario: 1=S, 0=N; NaN si faltante."
+delta_asig_acep_h,float64,4.2,Horas entre fecha_asignada y fecha_aceptada (negativos -> NaN).
+t_tarea_hh,float64,3.03,
+fecha_1aceptada,datetime64[ns],2.48,
+fecha_aceptada,datetime64[ns],2.48,
+delta_asig_fin_h,float64,2.42,Horas entre fecha_asignada y fecha_finalizada (negativos -> NaN).
+t_fin_asig_hh,float64,2.42,
+fecha_finalizada,datetime64[ns],2.41,
+t_sin_pausas_h,float64,2.41,Duración sin pausas en horas (convertida desde formato hora/fecha de Excel).
+t_sin_pausas_hh,object,2.41,
+usr_finaliza,object,2.41,
+usr_finaliza_hash,object,2.41,Hash SHA-256 (12 chars) del valor original para pseudonimización (determinístico).
+empresa_tarea,object,1.19,
+id_tarea,string,1.19,
+id_tarea_num,Int64,1.19,ID de tarea convertido a numérico (Int64); NaN cuando venía como '-' en la fuente.
+t_asignada_hh,float64,0.64,
+canton_ult_det_his,object,0.43,
+obs_ult_det_his,object,0.12,
+area_crea,object,0.01,
+nombres_usuario_crea_tarea,object,0.01,
+nombres_usuario_crea_tarea_hash,object,0.01,Hash SHA-256 (12 chars) del valor original para pseudonimización (determinístico).
+t_fin_asig_hlab_mm,float64,0.01,
+anio,Int64,0.0,Año calendario de fecha_tarea.
+anio_iso,Int64,0.0,Año ISO (puede diferir a fin de año).
+area_cierre_escala,object,0.0,
+ciudad_asignado,object,0.0,
+dia,Int64,0.0,Día del mes de fecha_tarea.
+dia_semana,Int64,0.0,"Día de la semana (0=Lunes, 6=Domingo)."
+es_fin_semana,Int64,0.0,"1 si sábado/domingo, 0 caso contrario."
+es_tarea_caso,Int64,0.0,
+es_tarea_interna,Int64,0.0,
+es_tarea_solicitud,Int64,0.0,
+estado_ult_det_his,object,0.0,
+fe_solicitada,datetime64[ns],0.0,
+fecha_1asignada,datetime64[ns],0.0,
+fecha_asignada,datetime64[ns],0.0,
+fecha_tarea,datetime64[ns],0.0,
+hora,Int64,0.0,Hora (0-23) de fecha_tarea.
+mes,Int64,0.0,Mes calendario (1-12) de fecha_tarea.
+nombre_proceso,object,0.0,
+nombre_tarea,object,0.0,
+obs_tarea,object,0.0,
+razon_social_tarea,object,0.0,
+semana_iso,Int64,0.0,Semana ISO.
+t_fin_ejec_hh,float64,0.0,
+t_pausada_hlab_mm,float64,0.0,
+t_pausada_ult_asig_mm,float64,0.0,
+tecnica_sucursal,object,0.0,
+telcos_movil,object,0.0,
+telcos_movil_flag,Int64,0.0,"Indicador binario: 1=SI, 0=NO."
+tiene_caso,Int64,0.0,"1 si numero_caso existe, 0 si no."
+tipo_asignado,object,0.0,
+tipo_tarea,object,0.0,
+tipo_tarea_norm,string,0.0,
+trazabilidad_tarea,object,0.0,
+trazabilidad_tarea_usr,object,0.0,
+ult_asignado_nombre,object,0.0,
+ult_asignado_nombre_hash,object,0.0,Hash SHA-256 (12 chars) del valor original para pseudonimización (determinístico).
+ult_canton,object,0.0,
+ult_oficina,object,0.0,
+ult_ref_asignado_nombre,object,0.0,
+ult_ref_asignado_nombre_hash,object,0.0,Hash SHA-256 (12 chars) del valor original para pseudonimización (determinístico).
